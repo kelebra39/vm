@@ -1,0 +1,6 @@
+{
+  "name": "VM Диагност",
+  "description": "Диагностика Dodge Caravan 1998 2.5 TD VM Motori через Bluetooth ELM327: считывание показаний ЭБУ, кодов ошибок DTC и AT-терминал.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

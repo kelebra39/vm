@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">VM Диагност</string>
+    <string name="vehicle_title">Dodge Caravan 1998</string>
+    <string name="vehicle_engine">2.5 TD VM Motori (425 OHV)</string>
+
+    <!-- Navigation tabs -->
+    <string name="nav_dashboard">Приборы</string>
+    <string name="nav_dtc">Ошибки</string>
+    <string name="nav_connection">ELM327</string>
+    <string name="nav_console">Терминал</string>
+
+    <!-- Status labels -->
+    <string name="status_disconnected">Отключено</string>
+    <string name="status_connecting">Подключение…</string>
+    <string name="status_initializing">Инициализация ELM327…</string>
+    <string name="status_connected">Подключено</string>
+    <string name="status_ecu_ready">ЭБУ на связи</string>
+    <string name="status_no_ecu">Адаптер подключен, ЭБУ не отвечает</string>
+    <string name="status_error">Ошибка подключения</string>
+
+    <!-- Actions -->
+    <string name="action_connect">Подключить</string>
+    <string name="action_disconnect">Отключить</string>
+    <string name="action_scan_dtc">Считать ошибки</string>
+    <string name="action_clear_dtc">Сбросить ошибки</string>
+    <string name="action_refresh_devices">Обновить список</string>
+    <string name="action_bt_settings">Настройки Bluetooth</string>
+    <string name="action_grant_bt_permission">Разрешить Bluetooth</string>
+    <string name="action_send">Отправить</string>
+</resources>
